@@ -1,0 +1,74 @@
+Here's a list of things that should work across devices and browsers. 
+
+## Adding a new feature? 
+
+ 1. Add tests below. 
+ 2. Test other items to makes sure nothing got broken
+
+## These things should work
+
+ 1. Copy this list into a [new issue](https://github.com/mozilla/network-pulse/issues/new). 
+ 2. Note your browser and device type. 
+ 3. Check off items that work. 
+ 4. Comment on those that don't. 
+
+```
+### Featured view
+ - [ ] this is default view for a new visitor
+ - [ ] only featured cards load
+ - [ ] cards are sorted by most recent at the top
+ - [ ] cards display in columns to fit browser width responsively
+ - [ ] cards contain title, a paragraph or two of text, two buttons, two icons
+
+### Project card
+ - [ ] Visit button opens a external link in a tab
+ - [ ] Get Involved button opens a external link in a tab
+ - [ ] link button reveals a URL to share (selected to copy on desktop)
+ - [ ] Fav icon shows selected state when tapped
+
+### Project shared. User opens link.
+ - [ ] single project detail view displayed
+ - [ ] search nav bar is showing with no menu items selected
+ - [ ] no weird scrolling in the background
+
+### Recent View
+ - [ ] all cards load
+ - [ ] cards are sorted with most recent at the top
+
+### Favs View
+ - [ ] shows message if no projects have been faved
+ - [ ] shows all faved cards
+ - [ ] fav icon shows selected state
+ - [ ] clicking on the star again un-favs it and removes from this screen
+
+### Search
+ - [ ] typing triggers a live search. relevant cards hide & show. 
+ - [ ] cancel search icon appears
+ - [ ] search with zero results shows message
+
+### Splash screen
+ - [ ] shows briefly while app loads
+
+### Footer
+ - [ ] sign up opens google form in a tab
+ - [ ] repo link opens in a tab
+
+### 404 screen
+ - [ ] shows error message for /brknURLs
+ - [ ] links to repo
+
+### Add Post Icon
+ - [ ] Opens form
+ - [ ] Add icon turns to Close icon
+ - [ ] Form scrolls as expected
+ - [ ] post is added to the spreadsheet
+ - [ ] card is added to the site
+
+### Categories/Issues screen
+ - [ ] on landing users see message about issues
+ - [ ] tapping on an issue only shows cards related to that issue
+ - [ ] cards are sorted by most recent at the top
+ - [ ] only one tag can be selected at a time
+```
+
+## Thanks!
