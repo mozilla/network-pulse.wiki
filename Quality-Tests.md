@@ -42,8 +42,12 @@ Here's a list of things that should work across devices and browsers.
  - [ ] clicking on the star again un-favs it and removes from this screen
 
 ### Search
- - [ ] typing triggers a live search. relevant cards hide & show. 
+ When a user begins typing:
  - [ ] cancel search icon appears
+ - [ ] hint text is hidden
+ - [ ] nav (and tags) are hidden
+ - [ ] add project button is hidden
+ - [ ] only applicable cards are visible
  - [ ] search with zero results shows message
 
 ### Splash screen
