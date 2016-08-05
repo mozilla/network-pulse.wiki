@@ -65,6 +65,7 @@ Here's a list of things that should work across devices and browsers.
 ### Favs View `coming soon`
  - [ ] shows message if no items have been faved
  - [ ] shows all faved cards
+ - [ ] most recently favourited project should appear first in the list
  - [ ] fav icon shows selected state
  - [ ] clicking on the star again un-favs it and removes from this screen
 
