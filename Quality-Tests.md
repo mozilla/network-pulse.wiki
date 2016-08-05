@@ -31,13 +31,13 @@ Here's a list of things that should work across devices and browsers.
 ### Item shared. User opens link.
  - [ ] single item detail view displayed
  - [ ] search nav bar is showing with no menu items selected
- - [ ] no weird scrolling in the background
 
 ### Search
  When a user begins typing:
  - [ ] cancel search icon appears
  - [ ] hint text is hidden
  - [ ] only applicable cards are visible
+ - [ ] shows "not found" messages if there's no matching project
  - [ ] `coming soon` nav (and tags) are hidden
  - [ ] `coming soon` add item button is hidden
  - [ ] `coming soon` search with zero results shows message
