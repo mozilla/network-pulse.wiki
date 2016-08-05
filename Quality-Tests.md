@@ -44,7 +44,7 @@ Here's a list of things that should work across devices and browsers.
 
 ### Add Post Icon
  - [ ] Opens form
- - [ ] `Coming Soon` Add icon turns to Close icon
+ - [ ] Add icon turns to Close icon
  - [ ] Form scrolls as expected
  - [ ] post is added to the spreadsheet
  - [ ] card is added to the site
