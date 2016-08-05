@@ -13,53 +13,34 @@ Here's a list of things that should work across devices and browsers.
  4. Comment on those that don't. 
 
 ```
-### Featured view
- - [ ] this is default view for a new visitor
- - [ ] only featured cards load
+### Splash screen
+ - [ ] shows briefly while app loads
+
+### Default view
  - [ ] cards are sorted by most recent at the top
  - [ ] cards display in columns to fit browser width responsively
  - [ ] cards contain title, a paragraph or two of text, two buttons, two icons
+ - [ ] `coming soon` height of card fits content 
 
-### Project card
- - [ ] Visit button opens a external link in a tab
- - [ ] Get Involved button opens a external link in a tab
+### Item card
+ - [ ] Visit button opens a external link in a new tab
+ - [ ] Get Involved button opens a external link in a new tab
  - [ ] link button reveals a URL to share (selected to copy on desktop)
  - [ ] Fav icon shows selected state when tapped
 
-### Project shared. User opens link.
- - [ ] single project detail view displayed
+### Item shared. User opens link.
+ - [ ] single item detail view displayed
  - [ ] search nav bar is showing with no menu items selected
  - [ ] no weird scrolling in the background
-
-### Recent View
- - [ ] all cards load
- - [ ] cards are sorted with most recent at the top
-
-### Favs View
- - [ ] shows message if no projects have been faved
- - [ ] shows all faved cards
- - [ ] fav icon shows selected state
- - [ ] clicking on the star again un-favs it and removes from this screen
 
 ### Search
  When a user begins typing:
  - [ ] cancel search icon appears
  - [ ] hint text is hidden
- - [ ] nav (and tags) are hidden
- - [ ] add project button is hidden
  - [ ] only applicable cards are visible
- - [ ] search with zero results shows message
-
-### Splash screen
- - [ ] shows briefly while app loads
-
-### Footer
- - [ ] sign up opens google form in a tab
- - [ ] repo link opens in a tab
-
-### 404 screen
- - [ ] shows error message for /brknURLs
- - [ ] links to repo
+ - [ ] `coming soon` nav (and tags) are hidden
+ - [ ] `coming soon` add item button is hidden
+ - [ ] `coming soon` search with zero results shows message
 
 ### Add Post Icon
  - [ ] Opens form
@@ -68,11 +49,35 @@ Here's a list of things that should work across devices and browsers.
  - [ ] post is added to the spreadsheet
  - [ ] card is added to the site
 
-### Categories/Issues screen
+### Footer
+ - [ ] sign up opens google form in a tab
+ - [ ] repo link opens in a tab
+
+### Featured view `coming soon`
+ - [ ] this is default view for a new visitor
+ - [ ] only featured cards load
+ - [ ] cards are sorted by most recent at the top
+
+### Recent View `coming soon`
+ - [ ] all cards load
+ - [ ] cards are sorted with most recent at the top
+
+### Favs View `coming soon`
+ - [ ] shows message if no items have been faved
+ - [ ] shows all faved cards
+ - [ ] fav icon shows selected state
+ - [ ] clicking on the star again un-favs it and removes from this screen
+
+### Categories/Issues screen `coming soon`
  - [ ] on landing users see message about issues
  - [ ] tapping on an issue only shows cards related to that issue
  - [ ] cards are sorted by most recent at the top
  - [ ] only one tag can be selected at a time
+
+### 404 screen `coming soon`
+ - [ ] shows error message for /brknURLs
+ - [ ] links to repo
+
 ```
 
 ## Thanks!
