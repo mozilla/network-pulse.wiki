@@ -77,8 +77,7 @@ Here's a list of things that should work across devices and browsers.
  - [ ] only one tag can be selected at a time
 
 ### 404 screen
- - [ ] shows error message for /brknURLs
- - [ ] links to repo
+ - [ ] shows error message for "project not found" URLs (e.g, https://mozilla.github.io/network-pulse/?id=p1111111111_i_do_not_exist)
 
 ```
 
