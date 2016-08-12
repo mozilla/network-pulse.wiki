@@ -34,18 +34,18 @@ Here's a list of things that should work across devices and browsers.
 
 ### Search
  As soon as the search bar is in focus / user clicks on search bar:
- - [ ] `coming soon` all projects appear
- - [ ] `coming soon` nav bar is hidden
- - [ ] `coming soon` add new project button is hidden
+ - [ ] all projects appear
+ - [ ] nav bar is hidden
+ - [ ] add new project button is hidden
  - [ ] `coming soon` (if user is previously on Issues Tab) issues buttons are hidden
- - [ ] `coming soon` cancel search icon appears
+ - [ ] cancel search icon appears
  When a user begins typing:
  - [ ] hint text is hidden
  - [ ] only applicable cards are visible
  - [ ] shows "not found" messages if there's no matching project
- - [ ] `coming soon` hitting ESC button returns to the tab/page you were on
+ - [ ] hitting ESC button returns to the tab/page you were on
  Clicks on the dismiss button
- - [ ] `coming soon` brings you back to the tab/page you were previously on
+ - [ ] brings you back to the tab/page you were previously on
 
 ### Add Post Icon
  - [ ] Opens form
