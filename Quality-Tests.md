@@ -43,9 +43,9 @@ Here's a list of things that should work across devices and browsers.
  - [ ] hint text is hidden
  - [ ] only applicable cards are visible
  - [ ] shows "not found" messages if there's no matching project
- - [ ] hitting ESC button returns to the tab/page you were on
+ - [ ] `coming soon` hitting ESC button returns to the tab/page you were on
  Clicks on the dismiss button
- - brings you back to the tab/page you were previously on
+ - `coming soon` brings you back to the tab/page you were previously on
 
 ### Add Post Icon
  - [ ] Opens form
