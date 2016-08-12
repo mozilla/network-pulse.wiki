@@ -38,8 +38,8 @@ Here's a list of things that should work across devices and browsers.
  - [ ] `coming soon` nav bar is hidden
  - [ ] `coming soon` add new project button is hidden
  - [ ] `coming soon` (if user is previously on Issues Tab) issues buttons are hidden
+ - [ ] `coming soon` cancel search icon appears
  When a user begins typing:
- - [ ] cancel search icon appears
  - [ ] hint text is hidden
  - [ ] only applicable cards are visible
  - [ ] shows "not found" messages if there's no matching project
