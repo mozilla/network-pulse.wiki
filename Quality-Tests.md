@@ -45,7 +45,7 @@ Here's a list of things that should work across devices and browsers.
  - [ ] shows "not found" messages if there's no matching project
  - [ ] `coming soon` hitting ESC button returns to the tab/page you were on
  Clicks on the dismiss button
- - `coming soon` brings you back to the tab/page you were previously on
+ - [ ] `coming soon` brings you back to the tab/page you were previously on
 
 ### Add Post Icon
  - [ ] Opens form
