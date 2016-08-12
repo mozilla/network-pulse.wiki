@@ -54,20 +54,16 @@ Here's a list of things that should work across devices and browsers.
  - [ ] post is added to the spreadsheet
  - [ ] card is added to the site
 
-### Footer
- - [ ] sign up opens google form in a tab
- - [ ] repo link opens in a tab
-
-### Featured view `coming soon`
+### Featured view
  - [ ] this is default view for a new visitor
  - [ ] only featured cards load
  - [ ] cards are sorted by most recent at the top
 
-### Recent View `coming soon`
+### Recent View
  - [ ] all cards load
  - [ ] cards are sorted with most recent at the top
 
-### Favs View `coming soon`
+### Favs View
  - [ ] shows message if no items have been faved
  - [ ] shows all faved cards
  - [ ] most recently favourited project should appear first in the list
@@ -80,7 +76,7 @@ Here's a list of things that should work across devices and browsers.
  - [ ] cards are sorted by most recent at the top
  - [ ] only one tag can be selected at a time
 
-### 404 screen `coming soon`
+### 404 screen
  - [ ] shows error message for /brknURLs
  - [ ] links to repo
 
