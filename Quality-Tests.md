@@ -70,11 +70,12 @@ Here's a list of things that should work across devices and browsers.
  - [ ] fav icon shows selected state
  - [ ] clicking on the star again un-favs it (and removes from this screen <--- `coming soon`)
 
-### Categories/Issues screen `coming soon`
+### Issues view `coming soon`
  - [ ] on landing users see message about issues
  - [ ] tapping on an issue only shows cards related to that issue
  - [ ] cards are sorted by most recent at the top
  - [ ] only one tag can be selected at a time
+ - [ ] clicking on an selected issue unselects it and brings you to the default Issues Tab view
 
 ### 404 screen
  - [ ] shows error message for "project not found" URLs (e.g, https://mozilla.github.io/network-pulse/?id=p1111111111_i_do_not_exist)
