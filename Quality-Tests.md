@@ -37,7 +37,7 @@ Here's a list of things that should work across devices and browsers.
  - [ ] all projects appear
  - [ ] nav bar is hidden
  - [ ] add new project button is hidden
- - [ ] `coming soon` (if user is previously on Issues Tab) issues buttons are hidden
+ - [ ] `coming soon` if user was previously on Issues Tab, issues buttons are now hidden
  - [ ] cancel search icon appears
  When a user begins typing:
  - [ ] hint text is hidden
