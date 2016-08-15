@@ -33,18 +33,21 @@ Here's a list of things that should work across devices and browsers.
  - [ ] search nav bar is showing with no menu items selected
 
 ### Search
- As soon as the search bar is in focus / user clicks on search bar:
+
+#### As soon as the search bar is in focus / user clicks on search bar:
  - [ ] all projects appear
  - [ ] nav bar is hidden
  - [ ] add new project button is hidden
  - [ ] `coming soon` if user was previously on Issues Tab, issues buttons are now hidden
  - [ ] cancel search icon appears
- When a user begins typing:
+
+#### When a user begins typing:
  - [ ] hint text is hidden
  - [ ] only applicable cards are visible
  - [ ] shows "not found" messages if there's no matching project
  - [ ] hitting ESC button returns to the tab/page you were on
- Clicks on the dismiss button
+ 
+#### Clicks on the dismiss button
  - [ ] brings you back to the tab/page you were previously on
 
 ### Add Post Icon
