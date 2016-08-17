@@ -73,7 +73,7 @@ Here's a list of things that should work across devices and browsers.
  - [ ] fav icon shows selected state
  - [ ] clicking on the star again un-favs it (and removes from this screen <--- `coming soon`)
 
-### Issues view `coming soon`
+### Issues view
  - [ ] on landing users see message about issues
  - [ ] tapping on an issue only shows cards related to that issue
  - [ ] cards are sorted by most recent at the top
