@@ -47,8 +47,15 @@ Here's a list of things that should work across devices and browsers.
  - [ ] shows "not found" messages if there's no matching project
  - [ ] hitting ESC button returns to the tab/page you were on
  
+#### `coming soon` URL includes search keyword
+ - [ ] URL gets updated with search keyword when search bar loses focus
+ - [ ] URL gets updated with search keyword when search bar is in focus and user hits "enter"
+ - [ ] Grab the updated URL and visit it on a new tab. Make sure it brings you to the Search view with the keyword prefilled and only matching projects are shown.
+
+
 #### Clicks on the dismiss button
  - [ ] brings you back to the tab/page you were previously on
+
 
 ### Add Post Icon
  - [ ] Opens form
