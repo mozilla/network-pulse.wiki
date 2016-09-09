@@ -1,1 +1,1 @@
-Welcome to the network-pulse wiki!
+Interested in contributing to this project? A good place to start is by helping with [Quality Tests](https://github.com/mozilla/network-pulse/wiki/Quality-Tests). File a new issue to say hello and let us know that you're interested.  
