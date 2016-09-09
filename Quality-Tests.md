@@ -16,53 +16,63 @@ Here's a list of things that should work across devices and browsers.
 ### Splash screen
  - [ ] shows briefly while app loads
 
-### Default view
+### Default view (Featured)
+ - [ ] `Featured` view is displayed and highlighted in menu
  - [ ] cards are sorted by most recent at the top
  - [ ] cards display in columns to fit browser width responsively
- - [ ] cards contain title, a paragraph or two of text, two buttons, two icons
- - [ ] `coming soon` height of card fits content 
+ - [ ] cards contain title, name and date, a paragraph or two of text, read more link, fav button
+ - [ ] `not yet implemented` height of card fits content 
 
 ### Item card
- - [ ] Visit button opens a external link in a new tab
- - [ ] Get Involved button opens a external link in a new tab
- - [ ] link button reveals a URL to share (selected to copy on desktop)
+ - [ ] `Read more` button opens the detail view, hides other cards
  - [ ] Fav icon shows selected state when tapped
+ - [ ] Images appear, fit to the top of some cards
 
-### Item shared. User opens link.
+### Detail view
+ - [ ] Visit button opens a external link in a new tab
+ - [ ] Get Involved button opens an external link in a new tab
+ - [ ] Link icon button reveals a URL to share (selected to copy on desktop)
+ - [ ] Fav icon shows selected state when tapped
+ - [ ] Fav state persists between detail and gallery view
+
+### Item URL shared. User opens link.
  - [ ] single item detail view displayed
- - [ ] search nav bar is showing with no menu items selected
+ - [ ] `back` button appears in nav bar
 
-### Search
+### Search 
+ - [ ] search bar appears at top of all views
+ - [ ] search includes icon left aligned
+ - [ ] placeholder text says "Search keywords, people, tags ...
 
-#### As soon as the search bar is in focus / user clicks on search bar:
- - [ ] all projects appear
+#### Search Active (tap on search bar)
+ - [ ] all projects disappear
  - [ ] nav bar is hidden
  - [ ] add new project button is hidden
- - [ ] `coming soon` if user was previously on Issues Tab, issues buttons are now hidden
- - [ ] cancel search icon appears
+ - [ ] if on Issues Tab, issues buttons are now hidden
+ - [ ] clear `X` button appears on right side
 
-#### When a user begins typing:
+#### Search Typing
  - [ ] hint text is hidden
- - [ ] only applicable cards are visible
+ - [ ] only relevant cards are visible
  - [ ] shows "not found" messages if there's no matching project
- - [ ] hitting ESC button returns to the tab/page you were on
- 
-#### `coming soon` URL includes search keyword
- - [ ] URL gets updated with search keyword when search bar loses focus
- - [ ] URL gets updated with search keyword when search bar is in focus and user hits "enter"
- - [ ] Grab the updated URL and visit it on a new tab. Make sure it brings you to the Search view with the keyword prefilled and only matching projects are shown.
 
+#### Search Exit
+ - [ ] exit search by pressing `esc` or tapping `X` icon on the right
+ - [ ] nav bar and search placeholder text returns
+ - [ ] returns to previous tab with nav highlighted
+ - [ ] URL does not include a search query
 
-#### Clicks on the dismiss button
- - [ ] brings you back to the tab/page you were previously on
-
+#### Search Share Query
+ - [ ] while searching, press enter or tap outside search bar to update URL with search query
+ - [ ] load search URL yields search results
 
 ### Add Post Icon
  - [ ] Opens form
  - [ ] Add icon turns to Close icon
- - [ ] Form scrolls as expected
- - [ ] post is added to the spreadsheet
- - [ ] card is added to the site
+ - [ ] Form scrolls as expected, close icon doesn't move
+ - [ ] Tap close icon to return to previous state
+ - [ ] Item is added to the spreadsheet
+ - [ ] Card is added to the site without browser refresh
 
 ### Featured view
  - [ ] this is default view for a new visitor
@@ -76,16 +86,16 @@ Here's a list of things that should work across devices and browsers.
 ### Favs View
  - [ ] shows message if no items have been faved
  - [ ] shows all faved cards
- - [ ] most recently favourited project should appear first in the list
+ - [ ] most recent project should appear first in the list
  - [ ] fav icon shows selected state
- - [ ] clicking on the star again un-favs it (and removes from this screen <--- `coming soon`)
+ - [ ] clicking on the heart un-favs it 
+ - [ ] `not yet implemented` un-faved projects immediately disappear from view 
 
 ### Issues view
- - [ ] on landing users see message about issues
+ - [ ] on landing here users see message about issues
  - [ ] tapping on an issue only shows cards related to that issue
  - [ ] cards are sorted by most recent at the top
- - [ ] only one tag can be selected at a time
- - [ ] clicking on an selected issue unselects it and brings you to the default Issues Tab view
+ - [ ] only one issue can be displayed at a time (though items can appear in multiple issues)
 
 ### 404 screen
  - [ ] shows error message for "project not found" URLs (e.g, https://mozilla.github.io/network-pulse/?id=p1111111111_i_do_not_exist)
