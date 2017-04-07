@@ -1,4 +1,4 @@
-Here's a list of things that should work across devices and browsers. 
+Here's a list of things that should work across devices and browsers. Note: checklist might need to be updated. Feel free to file a [new issue](https://github.com/mozilla/network-pulse/issues/new) with suggestions. 
 
 ## Adding a new feature? 
 
